@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عامان على التحرير | منبر فنار الفكري — فجر الشام وأسئلة النهضة</title>
+<meta property="og:image" content="https://saedhalimi.github.io/Fanar_Tahrir/preview.jpg">
+<meta property="og:title" content="عامان على التحرير | منبر فنار الفكري">
+<meta property="og:description" content="منبر فنار الفكري — ذاكرة الشام، أسئلة المنتدى الفكري، ومختبر التأصيل والبناء.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --emerald: #0B4F4A;
+    --emerald-deep: #073632;
+    --emerald-light: #136B64;
+    --gold: #C9963B;
+    --gold-light: #E8C276;
+    --gold-soft: #FCF6E8;
+    --bg: #FAF8F3;
+    --surface: #FFFFFF;
+    --surface-alt: #F2F5F4;
+    --text: #152423;
+    --text-muted: #516462;
+    --border: #DCE5E3;
+    --success: #0F766E;
+    --success-soft: #EBF7F6;
+    --danger: #B91C1C;
+    --danger-soft: #FEF2F2;
+    --shadow: 0 6px 22px rgba(11, 79, 74, 0.07);
+    --radius: 18px;
+  }
+  [data-theme="dark"] {
+    --emerald: #14B8A6;
+    --emerald-deep: #06211F;
+    --emerald-light: #0D9488;
+    --gold: #EAB308;
+    --gold-light: #FDE047;
+    --gold-soft: #262010;
+    --bg: #081312;
+    --surface: #0F201E;
+    --surface-alt: #162C2A;
+    --text: #EAF3F2;
+    --text-muted: #9CB4B1;
+    --border: #223E3B;
+    --success: #2DD4BF;
+    --success-soft: #0C2A27;
+    --danger: #F87171;
+    --danger-soft: #2C1414;
+    --shadow: 0 8px 26px rgba(0, 0, 0, 0.42);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Cairo', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    transition: background .25s ease, color .25s ease;
+    overflow-x: hidden;
+  }
+  .amiri { font-family: 'Amiri', 'Cairo', serif; }
+  button, input, textarea, select { font-family: inherit; }
+
+  /* Header & Damascene Pattern */
+  .site-header {
+    position: sticky; top: 0; z-index: 40;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow);
+  }
+  .top-ribbon {
+    position: relative;
+    background: linear-gradient(135deg, #073632 0%, #0B4F4A 60%, #115E58 100%);
+    color: #fff;
+    overflow: hidden;
+    border-bottom: 2px solid var(--gold);
+  }
+  .pattern-svg {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    opacity: 0.12; pointer-events: none;
+  }
+  .header-inner { max-width: 1120px; margin: 0 auto; padding: 12px 16px; position: relative; z-index: 2; }
+  .header-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand-badge {
+    width: 48px; height: 48px; border-radius: 14px;
+    background: rgba(201, 150, 59, 0.18);
+    border: 2px solid var(--gold-light);
+    color: var(--gold-light);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.45rem; font-weight: 900; flex-shrink: 0;
+  }
+  .brand h1 { font-size: 1.08rem; font-weight: 900; color: #fff; line-height: 1.28; }
+  .brand p { font-size: .78rem; color: #D5ECE9; font-weight: 600; }
+
+  .header-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .btn {
+    border: 1px solid var(--border); background: var(--surface-alt); color: var(--text);
+    padding: 8px 14px; border-radius: 12px; font-size: .82rem; font-weight: 700;
+    cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    transition: .2s; min-height: 40px;
+  }
+  .btn:hover { border-color: var(--gold); transform: translateY(-1px); }
+  .btn-primary { background: var(--emerald); color: #fff; border-color: var(--emerald); }
+  .btn-primary:hover { background: var(--emerald-light); color: #fff; }
+  .btn-gold { background: var(--gold); color: #073632; border-color: var(--gold); font-weight: 800; }
+  .btn-gold:hover { filter: brightness(1.06); }
+  .btn-ghost { background: rgba(255,255,255,0.12); color: #fff; border-color: rgba(255,255,255,0.28); }
+  .btn-ghost:hover { background: rgba(255,255,255,0.22); border-color: var(--gold-light); }
+
+  /* Tabs Bar */
+  .tabs-wrap { max-width: 1120px; margin: 0 auto; padding: 8px 16px; }
+  .tabs-bar { display: flex; gap: 7px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+  .tabs-bar::-webkit-scrollbar { display: none; }
+  .tab-btn {
+    flex-shrink: 0; padding: 9px 14px; border-radius: 12px;
+    border: 1px solid var(--border); background: var(--surface-alt); color: var(--text);
+    font-size: .83rem; font-weight: 700; cursor: pointer; transition: .2s;
+    display: inline-flex; align-items: center; gap: 6px; min-height: 40px;
+  }
+  .tab-btn.active {
+    background: var(--emerald); color: #fff; border-color: var(--gold);
+    box-shadow: 0 3px 12px rgba(11, 79, 74, 0.22);
+  }
+
+  /* Main Layout */
+  main { flex: 1; max-width: 1120px; width: 100%; margin: 0 auto; padding: 22px 16px 46px; }
+  .tab-panel { display: none; animation: fadeUp .28s ease; }
+  .tab-panel.active { display: block; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+  /* Cards & Grids */
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow); margin-bottom: 20px;
+  }
+  .hero-card {
+    position: relative; overflow: hidden;
+    background: linear-gradient(135deg, #073632 0%, #0B4F4A 65%, #125E57 100%);
+    color: #fff; border: 1.5px solid rgba(201, 150, 59, 0.55);
+  }
+  .hero-card p { color: #DCF0ED; }
+  .sec-title { font-size: 1.22rem; font-weight: 900; color: var(--emerald); margin-bottom: 6px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .hero-card .sec-title { color: #fff; }
+  .sec-sub { font-size: .88rem; color: var(--text-muted); margin-bottom: 16px; }
+
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+
+  .box-soft { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 14px; padding: 15px; }
+  .box-gold { background: var(--gold-soft); border: 1px solid rgba(201, 150, 59, 0.45); border-radius: 14px; padding: 15px; }
+  .box-success { background: var(--success-soft); border: 1px solid rgba(15, 118, 110, 0.35); border-radius: 14px; padding: 15px; }
+  .box-danger { background: var(--danger-soft); border: 1px solid rgba(185, 28, 28, 0.3); border-radius: 14px; padding: 15px; }
+
+  .badge {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 3px 10px; border-radius: 99px; font-size: .74rem; font-weight: 800;
+  }
+  .badge-gold { background: var(--gold-soft); color: #8A5E14; border: 1px solid rgba(201,150,59,.45); }
+  [data-theme="dark"] .badge-gold { color: var(--gold-light); }
+  .badge-emerald { background: var(--success-soft); color: var(--emerald); border: 1px solid rgba(11,79,74,.25); }
+
+  /* Expandable Cards */
+  .exp-card {
+    border: 1px solid var(--border); border-radius: 14px; background: var(--surface);
+    overflow: hidden; transition: .2s;
+  }
+  .exp-head {
+    padding: 14px 16px; background: var(--surface-alt); cursor: pointer;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .exp-body { padding: 15px 16px; border-top: 1px solid var(--border); display: none; font-size: .88rem; }
+  .exp-card.open .exp-body { display: block; }
+  .exp-card.open .exp-arrow { transform: rotate(180deg); }
+  .exp-arrow { transition: transform .2s; font-size: .82rem; color: var(--gold); flex-shrink: 0; }
+
+  /* Diagnostic Switches */
+  .switch-card {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 15px; border-radius: 14px; border: 2px solid var(--border);
+    background: var(--surface-alt); cursor: pointer; transition: .2s;
+  }
+  .switch-card.on { border-color: var(--emerald); background: var(--success-soft); }
+  .toggle-pill {
+    width: 52px; height: 28px; border-radius: 99px; background: var(--border);
+    position: relative; flex-shrink: 0; transition: .25s;
+  }
+  .toggle-pill::after {
+    content: ''; position: absolute; top: 3px; right: 3px;
+    width: 22px; height: 22px; border-radius: 50%; background: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,.2); transition: .25s;
+  }
+  .switch-card.on .toggle-pill { background: var(--emerald); }
+  .switch-card.on .toggle-pill::after { transform: translateX(-24px); }
+
+  /* Inputs */
+  textarea.field, input.field, select.field {
+    width: 100%; padding: 11px 13px; border-radius: 12px;
+    border: 1.5px solid var(--border); background: var(--surface); color: var(--text);
+    font-size: .9rem; outline: none; transition: .2s;
+  }
+  textarea.field:focus, input.field:focus, select.field:focus { border-color: var(--emerald); }
+
+  /* Quiz Options */
+  .opt-btn {
+    width: 100%; text-align: right; padding: 11px 14px; border-radius: 12px;
+    border: 1.5px solid var(--border); background: var(--surface); color: var(--text);
+    font-size: .86rem; font-weight: 700; cursor: pointer; transition: .18s; margin-bottom: 8px; display: block;
+  }
+  .opt-btn:hover { border-color: var(--gold); }
+  .opt-btn.correct { border-color: var(--success); background: var(--success-soft); color: var(--success); }
+  .opt-btn.wrong { border-color: var(--danger); background: var(--danger-soft); color: var(--danger); }
+
+  /* Timer & Progress */
+  .timer-display {
+    font-size: 2.5rem; font-weight: 900; letter-spacing: 1px; color: var(--gold-light);
+    background: var(--emerald-deep); padding: 12px 26px; border-radius: 16px;
+    border: 2px solid var(--gold); display: inline-block; min-width: 165px; text-align: center;
+  }
+  .bar-track { height: 11px; background: var(--border); border-radius: 99px; overflow: hidden; margin: 12px 0; }
+  .bar-fill { height: 100%; width: 0%; transition: width .35s linear, background-color .35s ease; }
+
+  /* Canvas Preview */
+  .canvas-wrap {
+    max-width: 440px; margin: 0 auto; border-radius: 18px; overflow: hidden;
+    border: 2px solid var(--gold); box-shadow: var(--shadow); background: #073632;
+  }
+  #pride-canvas { width: 100%; height: auto; display: block; }
+
+  /* Theme Swatches */
+  .swatch-btn {
+    flex: 1; min-width: 110px; padding: 10px 12px; border-radius: 12px;
+    border: 2px solid var(--border); cursor: pointer; font-weight: 800; font-size: .82rem;
+    text-align: center; transition: .2s;
+  }
+  .swatch-btn.active { border-color: var(--gold); box-shadow: 0 0 0 2px rgba(201,150,59,.35); }
+
+  /* Toast */
+  .toast {
+    position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%) translateY(20px);
+    background: var(--emerald-deep); color: #fff; border: 1.5px solid var(--gold);
+    padding: 11px 18px; border-radius: 14px; font-size: .85rem; font-weight: 700;
+    z-index: 80; opacity: 0; pointer-events: none; transition: .28s; max-width: 92vw;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  footer {
+    background: var(--emerald-deep); color: #D4E8E5; padding: 22px 16px;
+    border-top: 3px solid var(--gold); margin-top: auto; font-size: .84rem; text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<header class="site-header">
+  <div class="top-ribbon">
+    <svg class="pattern-svg" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="sham-geo" width="48" height="48" patternUnits="userSpaceOnUse">
+          <path d="M24 0 L48 24 L24 48 L0 24 Z M24 8 L40 24 L24 40 L8 24 Z" fill="none" stroke="#E8C276" stroke-width="1"/>
+          <circle cx="24" cy="24" r="3" fill="#E8C276"/>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#sham-geo)"/>
+    </svg>
+    <div class="header-inner">
+      <div class="header-row">
+        <div class="brand">
+          <div class="brand-badge">ف</div>
+          <div>
+            <h1>عامان على التحرير | منبر فنار الفكري</h1>
+            <p>فجر الشام وأسئلة النهضة — من طرابلسَ الشام إلى دمشقَ الأبيّة</p>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button class="btn btn-gold" onclick="copyGreeting()">📋 نسخ رسالة التهنئة</button>
+          <button class="btn btn-ghost" id="theme-btn" onclick="toggleTheme()">🌙 ليلي</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tabs-wrap">
+    <nav class="tabs-bar" aria-label="أقسام المنبر">
+      <button class="tab-btn active" id="tbtn-1" onclick="switchTab('tab-1')">🌅 1. فجر الشام وذاكرة الأمة</button>
+      <button class="tab-btn" id="tbtn-2" onclick="switchTab('tab-2')">🏛️ 2. المنتدى الفكري</button>
+      <button class="tab-btn" id="tbtn-3" onclick="switchTab('tab-3')">🧭 3. مختبر البناء والتأصيل</button>
+      <button class="tab-btn" id="tbtn-4" onclick="switchTab('tab-4')">🎙️ 4. منبر الشباب</button>
+      <button class="tab-btn" id="tbtn-5" onclick="switchTab('tab-5')">✨ 5. اختبار الوعي وبطاقة الفخر</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- ==================== TAB 1: فجر الشام وذاكرة الأمة ==================== -->
+  <section id="tab-1" class="tab-panel active">
+    <div class="card hero-card">
+      <svg class="pattern-svg" xmlns="http://www.w3.org/2000/svg"><rect width="100%" height="100%" fill="url(#sham-geo)"/></svg>
+      <div style="position:relative;z-index:2;">
+        <span class="badge" style="background:rgba(232,194,118,.22);color:#FDE6B0;border:1px solid var(--gold-light);margin-bottom:10px;">
+          🌿 الذكرى الثانية لتحرير سوريا — من طرابلسَ الشام إلى دمشقَ الأبيّة
+        </span>
+        <h2 class="sec-title" style="font-size:1.42rem;">ما أضيقَ ما كنا نظنّه من الأفق، وما أوسعَ ما فتح الله به على هذه الأمة!</h2>
+        <p class="amiri" style="font-size:1.22rem;line-height:1.9;max-width:850px;margin:10px 0 14px;color:#FFF9EB;">
+          «عامانِ على فجرٍ أشرق حين أُغلقت الأسبابُ في أعين البشر؛ فتنفّس فيه المظلومون والمعتقلون عبقَ الحرية، وسقط معه جدارُ اليأس في قلوب الملايين، لتبدأ رحلةُ الوعي والعمران والبناء.»
+        </p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
+          <button class="btn btn-gold" onclick="copyGreeting()">📋 نسخ رسالة التهنئة الكاملة</button>
+          <button class="btn btn-ghost" onclick="switchTab('tab-2')">تصفح محاور المنتدى الفكري ←</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- أ: مكانة الشام في الهدي النبوي والتاريخ -->
+    <div class="card">
+      <h3 class="sec-title">🕌 مكانة الشام في الهدي النبوي والتاريخ الإسلامي</h3>
+      <p class="sec-sub">معالم راسخة من السُّنّة الصحيحة والتاريخ الحضاري لبلاد الشام:</p>
+      <div class="grid-3">
+        <div class="box-gold">
+          <span class="badge badge-emerald" style="margin-bottom:8px;">صحيح البخاري (ح 1037)</span>
+          <h4 style="color:var(--emerald);margin-bottom:6px;">الدعاء النبوي بالبركة</h4>
+          <p style="font-size:.86rem;">عن ابن عمر رضي الله عنهما أن النبي ﷺ قال: <strong class="amiri" style="font-size:1.05rem;">«اللَّهُمَّ بَارِكْ لَنَا فِي شَامِنَا، اللَّهُمَّ بَارِكْ لَنَا فِي يَمَنِنَا»</strong>؛ دعوةٌ خالدة شملت أرض الشام ببركة العلم والرزق والإيمان والثبات.</p>
+        </div>
+        <div class="box-soft">
+          <span class="badge badge-gold" style="margin-bottom:8px;">رواه الترمذي وأحمد (صحيح)</span>
+          <h4 style="color:var(--emerald);margin-bottom:6px;">بسط الملائكة أجنحتها</h4>
+          <p style="font-size:.86rem;">عن زيد بن ثابت رضي الله عنه قال: قال رسول الله ﷺ: <strong class="amiri" style="font-size:1.05rem;">«طُوبَى لِلشَّامِ»</strong>، فقلنا: لأيّ ذلك يا رسول الله؟ قال: <strong class="amiri" style="font-size:1.05rem;">«لِأَنَّ مَلَائِكَةَ الرَّحْمَنِ بَاسِطَةٌ أَجْنِحَتَهَا عَلَيْهَا»</strong>.</p>
+        </div>
+        <div class="box-soft">
+          <span class="badge badge-emerald" style="margin-bottom:8px;">التاريخ الحضاري والعلمي</span>
+          <h4 style="color:var(--emerald);margin-bottom:6px;">حاضرة العلم والرباط والعمران</h4>
+          <p style="font-size:.86rem;">من الجامع الأموي بدمشق إلى مدارس حلب وحمص وطرابلسَ الشام، كانت بلاد الشام منارةً للعلم والعدل والإصلاح؛ خرّجت أئمةً مجدّدين وحملت رسالة الرحمة والعمران عبر القرون.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ب: من طرابلس الشام إلى دمشق الأبية -->
+    <div class="card">
+      <h3 class="sec-title">🤍 من طرابلسَ الشام إلى دمشقَ الأبيّة — جرحٌ واحد وفرحةٌ واحدة</h3>
+      <div class="box-soft" style="font-size:.92rem;line-height:1.9;">
+        <p style="margin-bottom:10px;">
+          لم تعرف طرابلسُ الشام يومًا مسافةً بين وجعها ووجع دمشق، ولا فاصلًا بين دمعها ودمع أهل الشام؛ فقد تقاسمت المدينتان مرارة عقودٍ ثقيلة من الظلم والقهر، وذاقت الأسر السورية واللبنانية معًا لوعةَ الاعتقال والغياب وفقدان الأحبّة.
+        </p>
+        <p>
+          وحين ظنّ كثيرون أن الأبواب أُغلقت إلى الأبد، أجرى الله سنّته في نصر المظلومين، فأشرق فجر الحرية ليكون بلسمًا للقلوب المكلومة، وبدايةَ عهدٍ نرجو الله أن يملأه بالعدل والسكينة والرحمة والعمران.
+        </p>
+      </div>
+    </div>
+
+    <!-- ج: ماذا غير التحرير في وجدان الأمة (4 بطاقات قابلة للتوسيع) -->
+    <div class="card">
+      <h3 class="sec-title">✨ ماذا غيّر التحرير في وجدان الأمة؟</h3>
+      <p class="sec-sub">اضغط على كل بطاقة لتأمل التحوّل النفسي والفكري العميق:</p>
+      <div id="shifts-container" style="display:flex;flex-direction:column;gap:10px;"></div>
+    </div>
+
+    <!-- د: كلمة إلى شباب فنار وشاباتها -->
+    <div class="card box-gold" style="margin-bottom:0;">
+      <h3 class="sec-title" style="color:var(--emerald);">🌿 كلمة إلى شباب فنار وشاباتها</h3>
+      <p style="font-size:.92rem;line-height:1.85;">
+        «أنتم في فعاليّات فنار <strong>أصحابُ الدعوة وأهلُ الدار وشركاءُ العمل وصُنّاعُ النجاح</strong>؛ نرى في كلّ واحدٍ منكم امتدادًا جميلًا للفكرة التي جمعتنا، وبكم تمتدّ الفكرة إلى البيوت والجامعات ومجالس الأصدقاء، وتبلغ من القلوب مواضعَ عظيمة. ففنار بكم تكبر، وفيكم تستثمر آمالها، ومن خلالكم تطلّ على مجتمعها.»
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== TAB 2: المنتدى الفكري ==================== -->
+  <section id="tab-2" class="tab-panel">
+    <div class="card hero-card">
+      <span class="badge" style="background:rgba(232,194,118,.22);color:#FDE6B0;border:1px solid var(--gold-light);margin-bottom:8px;">
+        المنتدى الفكري لمؤسسة فنار
+      </span>
+      <h2 class="sec-title">عامان على التحرير — أسئلة فكرية على المحك</h2>
+      <div style="display:flex;flex-wrap:wrap;gap:14px;font-size:.88rem;margin-top:10px;color:#E6F5F3;font-weight:700;">
+        <span>📅 السبت 5/12</span>
+        <span>🕘 من الساعة 10 صباحًا حتى 2 ظهرًا</span>
+        <span>📍 المركز الثقافي في المزة</span>
+        <span>⏱️ 20 دقيقة لكل متحدث</span>
+      </div>
+    </div>
+
+    <div id="speakers-grid" class="grid-2"></div>
+  </section>
+
+  <!-- ==================== TAB 3: مختبر البناء والتأصيل ==================== -->
+  <section id="tab-3" class="tab-panel">
+    <!-- أ: المسارات الثلاثة -->
+    <div class="card">
+      <h2 class="sec-title">🧭 المسارات الثلاثة لإدارة مؤسسات الدولة بعد التحرير</h2>
+      <p class="sec-sub">مقارنة تحليلية لخيارات التعامل مع مؤسسات الدولة في المرحلة الانتقالية:</p>
+      <div id="paths-tabs" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;"></div>
+      <div id="path-detail-box" class="box-soft"></div>
+    </div>
+
+    <!-- ب: معادلة الفاروقي في التأصيل والإنزال -->
+    <div class="card">
+      <h2 class="sec-title">⚖️ معادلة الفاروقي في التأصيل والإنزال على الواقع</h2>
+      <p class="sec-sub">فعّل أو عطّل الركيزتين المعرفيتين أدناه لاستكشاف التشخيص الحضاري للحالات الأربع:</p>
+
+      <div class="grid-2" style="margin-bottom:16px;">
+        <div id="sw-modern" class="switch-card on" onclick="toggleFaruqi('modern')" role="switch" aria-checked="true">
+          <div>
+            <strong style="display:block;color:var(--emerald);font-size:.95rem;">1. فهم عميق للدولة الحديثة ونقدها</strong>
+            <span style="font-size:.8rem;color:var(--text-muted);">معرفة آليات المؤسسات وانتقاء النافع منها ونبذ الفاسد</span>
+          </div>
+          <div class="toggle-pill"></div>
+        </div>
+
+        <div id="sw-sharia" class="switch-card on" onclick="toggleFaruqi('sharia')" role="switch" aria-checked="true">
+          <div>
+            <strong style="display:block;color:var(--emerald);font-size:.95rem;">2. تأصيل علمي لأصول النظام الإسلامي ومقاصده</strong>
+            <span style="font-size:.8rem;color:var(--text-muted);">استيعاب المبادئ الشرعية وفقه الواقع والتدرج في التنزيل</span>
+          </div>
+          <div class="toggle-pill"></div>
+        </div>
+      </div>
+
+      <div id="faruqi-result" class="box-success"></div>
+    </div>
+  </section>
+
+  <!-- ==================== TAB 4: منبر الشباب ==================== -->
+  <section id="tab-4" class="tab-panel">
+    <div class="card hero-card">
+      <span class="badge" style="background:rgba(232,194,118,.22);color:#FDE6B0;border:1px solid var(--gold-light);margin-bottom:8px;">
+        مسابقة مؤسسة فنار الفكرية للشباب
+      </span>
+      <h2 class="sec-title">«ماذا غيّر التحرير فيك؟»</h2>
+      <p style="font-size:.9rem;margin-bottom:12px;">
+        للتحرير تاريخٌ تكتبه الأحداث الكبرى، وتاريخٌ آخر تكتبه التحوّلات العميقة في أعماق الإنسان؛ وهذا التاريخ الثاني هو ما ننتظر سماعه في كلماتكم.
+      </p>
+      <div class="grid-3" style="font-size:.82rem;">
+        <div style="background:rgba(255,255,255,.1);padding:10px 12px;border-radius:12px;">🎥 <strong>المشاركة:</strong> مقطع مرئي بحد أقصى <strong>5 دقائق</strong> يُرسل لواتساب فنار المعتمد.</div>
+        <div style="background:rgba(255,255,255,.1);padding:10px 12px;border-radius:12px;">⏰ <strong>الموعد:</strong> آخر موعد للاستقبال يوم <strong>الخميس الساعة 2:00 ظهرًا</strong>.</div>
+        <div style="background:rgba(255,255,255,.1);padding:10px 12px;border-radius:12px;">🏆 <strong>التكريم:</strong> اختيار 5 مشاركات لمنبر السبت مع تصويت الجمهور والتكريم.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="sec-title">🏅 معايير التحكيم الثلاثة</h3>
+      <div class="grid-3">
+        <div class="box-soft"><strong>أولًا: الانضباط الزمني</strong><p style="font-size:.83rem;color:var(--text-muted);margin-top:4px;">التقيّد التام بالمدة المحددة للكلمة وهي 5 دقائق حدًّا أقصى.</p></div>
+        <div class="box-soft"><strong>ثانيًا: عمق الفكرة وأصالتها</strong><p style="font-size:.83rem;color:var(--text-muted);margin-top:4px;">قدرة المضمون على النفاذ إلى جوهر السؤال وصدق التجربة.</p></div>
+        <div class="box-soft"><strong>ثالثًا: جمال التعبير وحسن الإلقاء</strong><p style="font-size:.83rem;color:var(--text-muted);margin-top:4px;">أسلوب المتحدث وتمكّنه من إيصال الفكرة بتأثير ووضوح.</p></div>
+      </div>
+    </div>
+
+    <!-- أداة 1: إعداد مسودة كلمتك -->
+    <div class="card">
+      <h3 class="sec-title">✍️ أداة إعداد مسودة كلمتك (مساحة تدريب شخصية على جهازك فقط)</h3>
+      <p class="sec-sub">تبقى كتاباتك هنا محفوظةً بخصوصية تامة على جهازك فقط لمساعدتك في صياغة كلمتك وضبط مدتها (المعدل المثالي لـ 5 دقائق هو 550–650 كلمة بسرعة 130 كلمة/دقيقة):</p>
+
+      <div class="grid-2" style="margin-bottom:14px;">
+        <div class="box-soft">
+          <label style="font-weight:800;font-size:.84rem;display:block;margin-bottom:5px;">1. الافتتاح ولحظة التحوّل:</label>
+          <textarea id="sp-1" class="field" rows="3" placeholder="كيف استقبلت فجر التحرير؟ وما المشهد الذي ما زال حيًّا في ذاكرتك؟" oninput="updateDraft()"></textarea>
+        </div>
+        <div class="box-soft">
+          <label style="font-weight:800;font-size:.84rem;display:block;margin-bottom:5px;">2. الجوهر الفكري: ماذا تغيّر في وعيك؟</label>
+          <textarea id="sp-2" class="field" rows="3" placeholder="كيف تغيّرت نظرتك لنفسك، ولليأس والأمل، ولسنن الله في التغيير؟" oninput="updateDraft()"></textarea>
+        </div>
+        <div class="box-soft">
+          <label style="font-weight:800;font-size:.84rem;display:block;margin-bottom:5px;">3. التحوّل إلى مسؤولية ومشروع:</label>
+          <textarea id="sp-3" class="field" rows="3" placeholder="كيف انتقلت من فرحة المشاهدة إلى شريكٍ في البناء والعمران؟" oninput="updateDraft()"></textarea>
+        </div>
+        <div class="box-soft">
+          <label style="font-weight:800;font-size:.84rem;display:block;margin-bottom:5px;">4. الخاتمة والرسالة:</label>
+          <textarea id="sp-4" class="field" rows="3" placeholder="رسالة قصيرة عميقة تبقى في قلوب الحاضرين بعد نزولك عن المنبر..." oninput="updateDraft()"></textarea>
+        </div>
+      </div>
+
+      <div class="box-gold">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+          <div style="font-size:.88rem;font-weight:800;">
+            عدد الكلمات: <span id="sp-words" style="color:var(--emerald);">0</span> كلمة &nbsp;|&nbsp;
+            الزمن التقديري (130 كلمة/د): <span id="sp-time" style="color:var(--emerald);">0:00</span>
+          </div>
+          <span id="sp-badge" class="badge badge-emerald">المستهدف: 550–650 كلمة (≤ 5:00)</span>
+        </div>
+        <div id="sp-preview" style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px;font-size:.87rem;white-space:pre-line;min-height:68px;color:var(--text-muted);">
+          ستتجمع مسودة كلمتك هنا تلقائيًّا فور الكتابة...
+        </div>
+        <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn btn-primary" onclick="copyDraft()">📋 نسخ مسودة الكلمة</button>
+          <button class="btn" onclick="clearDraft()">مسح المسودة</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- أداة 2: مؤقت البروفة الحي 5:00 -->
+    <div class="card" style="text-align:center;">
+      <h3 class="sec-title" style="justify-content:center;">⏱️ مؤقّت البروفة الحيّ (5:00 دقائق)</h3>
+      <p class="sec-sub">تدرّب على إلقاء كلمتك بصوت مسموع وراقب شريط الإيقاع اللوني:</p>
+      <div id="reh-clock" class="timer-display">05:00</div>
+      <div class="bar-track" style="max-width:520px;margin:14px auto 8px;">
+        <div id="reh-bar" class="bar-fill" style="background:#0B4F4A;width:0%;"></div>
+      </div>
+      <div id="reh-cue" style="font-size:.9rem;font-weight:800;color:var(--emerald);margin-bottom:14px;">
+        🟢 جاهز للبدء — الأخضر (0:00–3:30) ⟵ الذهبي (3:30–4:30) ⟵ الأحمر للختام (4:30–5:00)
+      </div>
+      <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:18px;">
+        <button class="btn btn-primary" id="reh-btn" onclick="toggleTimer()">▶ ابدأ البروفة</button>
+        <button class="btn" onclick="resetTimer()">↺ إعادة (5:00)</button>
+      </div>
+
+      <div class="box-soft" style="text-align:right;max-width:640px;margin:0 auto;">
+        <strong style="display:block;font-size:.86rem;color:var(--emerald);margin-bottom:8px;">تقييمك الذاتي السريع بعد البروفة (خاص بك):</strong>
+        <label style="display:flex;align-items:center;gap:8px;font-size:.84rem;margin-bottom:6px;cursor:pointer;">
+          <input type="checkbox" style="width:17px;height:17px;accent-color:var(--emerald);"> أنهيتُ كلمتي قبل تمام الدقيقة الخامسة دون استعجال.
+        </label>
+        <label style="display:flex;align-items:center;gap:8px;font-size:.84rem;margin-bottom:6px;cursor:pointer;">
+          <input type="checkbox" style="width:17px;height:17px;accent-color:var(--emerald);"> أجبتُ بعمق وصدق عن «ماذا غيّر التحرير فيّ؟» لا مجرد سردٍ للأحداث.
+        </label>
+        <label style="display:flex;align-items:center;gap:8px;font-size:.84rem;cursor:pointer;">
+          <input type="checkbox" style="width:17px;height:17px;accent-color:var(--emerald);"> نبرة صوتي هادئة وواثقة، وختمتُ برسالة أمل وبناء واضحة.
+        </label>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TAB 5: اختبار الوعي وبطاقة الفخر ==================== -->
+  <section id="tab-5" class="tab-panel">
+    <!-- أداة 3: اختبار الوعي الشامي والحضاري -->
+    <div class="card">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:14px;">
+        <div>
+          <h2 class="sec-title">🧠 اختبار الوعي الشامي والحضاري (6 أسئلة)</h2>
+          <p class="sec-sub" style="margin-bottom:0;">تقييم ذاتي فوري مع توضيح علمي لكل سؤال:</p>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <span class="badge badge-gold" id="quiz-score">النتيجة: 0 / 6</span>
+          <button class="btn" onclick="resetQuiz()">إعادة الاختبار ↺</button>
+        </div>
+      </div>
+      <div id="quiz-container"></div>
+    </div>
+
+    <!-- أداة 4: صانع بطاقة الفخر (HTML5 Canvas 1080x1080 PNG) -->
+    <div class="card">
+      <h2 class="sec-title">🎨 صانع بطاقة الفخر (عامان على التحرير)</h2>
+      <p class="sec-sub">صمّم بطاقتك الشخصية بدقة عالية (1080×1080) وحمّلها مباشرةً كصورة PNG لمشاركتها على واتساب:</p>
+
+      <div class="grid-2" style="align-items:start;">
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <div>
+            <label style="font-size:.82rem;font-weight:800;display:block;margin-bottom:4px;">الاسم:</label>
+            <input id="c-name" class="field" placeholder="مثال: سائد حليمي" oninput="drawPrideCard()">
+          </div>
+          <div>
+            <label style="font-size:.82rem;font-weight:800;display:block;margin-bottom:4px;">المدينة:</label>
+            <input id="c-city" class="field" placeholder="طرابلس الشام / دمشق / حلب / حمص..." oninput="drawPrideCard()">
+          </div>
+          <div>
+            <label style="font-size:.82rem;font-weight:800;display:block;margin-bottom:4px;">اختر عبارة ملهمة أو اكتب سطرك الخاص:</label>
+            <select id="c-motto-sel" class="field" onchange="onMottoSelect()">
+              <option value="0">حين أُغلقت الأسبابُ فتحَ اللهُ فجرَ الشام؛ ليكون نصرُنا وعيًا وبناءً وعمرانًا.</option>
+              <option value="1">سقط جدارُ اليأس في نفوسنا، وعاد اليقينُ بأن فجرَ الأمة أقربُ مما نظنّ.</option>
+              <option value="2">من طرابلسَ الشام إلى دمشقَ الأبيّة: جرحٌ واحدٌ في المحنة، وأملٌ واحدٌ في النهضة.</option>
+              <option value="3">النصرُ الحقيقي يبدأ حين نُحوّل فرحةَ التحرير إلى مشروعِ علمٍ وعملٍ وإتقان.</option>
+              <option value="custom">✍️ كتابة عبارة خاصة بي...</option>
+            </select>
+          </div>
+          <div id="c-custom-wrap" style="display:none;">
+            <textarea id="c-custom-text" class="field" rows="2" maxlength="110" placeholder="اكتب جملتك القصيرة هنا (حد أقصى 110 أحرف)..." oninput="drawPrideCard()"></textarea>
+          </div>
+
+          <div>
+            <label style="font-size:.82rem;font-weight:800;display:block;margin-bottom:6px;">اختر تصميم البطاقة:</label>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button class="swatch-btn active" id="sw-th-emerald" style="background:#0B4F4A;color:#FDE6B0;" onclick="setCardTheme('emerald')">الأخضر الشامي</button>
+              <button class="swatch-btn" id="sw-th-gold" style="background:#F7ECD5;color:#5A3E0E;" onclick="setCardTheme('gold')">الذهبي الدمشقي</button>
+              <button class="swatch-btn" id="sw-th-night" style="background:#0E1A22;color:#E8C276;" onclick="setCardTheme('night')">الليلي الوقور</button>
+            </div>
+          </div>
+
+          <button class="btn btn-gold" style="width:100%;font-size:.94rem;padding:12px;" onclick="downloadCardPNG()">⬇️ تحميل البطاقة كصورة PNG</button>
+        </div>
+
+        <div>
+          <div class="canvas-wrap">
+            <canvas id="pride-canvas" width="1080" height="1080"></canvas>
+          </div>
+          <p style="text-align:center;font-size:.76rem;color:var(--text-muted);margin-top:8px;">معاينة حية بدقة 1080×1080 — تُنشأ بالكامل على جهازك</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p style="font-weight:800;color:#fff;margin-bottom:4px;">مبادرة فكرية إهداءً إلى إخوتي وأخواتي في مؤسسة فنار — عامان على التحرير</p>
+  <p style="font-size:.78rem;color:#B8D4D0;">تعمل جميع الأدوات في هذا المنبر بخصوصية تامة داخل متصفحك دون أي جمع خارجي للبيانات.</p>
+</footer>
+
+<script>
+/* ================= DATA ================= */
+const GREETING_TEXT = `من طرابلسَ الشام… إلى دمشقَ الأبيّة، وأهلِ الشامِ الأعزّاء، وإخوتي وأخواتي في فنار 🌿
+
+السلام عليكم ورحمة الله وبركاته،
+
+ما أضيقَ ما كنا نظنّه من الأفق، وما أوسعَ ما فتح الله به على هذه الأمة!
+من طرابلسَ الشام —المدينة التي لم تعرف يومًا مسافةً بين وجعها ووجعكم، ولا فاصلًا بين دمعها ودمعكم، والتي قاسمتكم مرارة عقودٍ ثقيلة من الظلم والقهر والغياب— أبعث إليكم اليوم مباركةً تخرج من القلب قبل القلم، في ذكرى «عامين على التحرير».
+
+هنيئًا لنا ولكم انقضاءُ عقودٍ من الاستبداد ظنّ كثيرون فيها أن الليل لن ينجلي، وأن الجدران أُطبِقت إلى الأبد… فإذا بقدرة الله عزّ وجلّ تُجري سننها، وتُري هذه الأمة كيف تُثمر الأسباب حين يصدق التوكّل ويثبت أصحاب الحق.
+
+ولئن كانت الجراح لم تندمل كلّها بعد، فإن أعظم ما صنعه التحرير هو ذلك النصر الفكري والشعوري الذي غيّر شيئًا عميقًا في داخلنا جميعًا؛ لقد سقط معه جدارُ اليأس في نفوس الملايين، وعاد إلينا الإيمان بأن التغيير ممكن، وأن الفرج أقرب مما تتصوّره حسابات البشر.
+
+واليوم، ونحن نتوسّم كلّ خيرٍ في هذه المرحلة الجديدة والعهد الجديد، ونسأل الله أن يجعله عهدَ فرجٍ وعدلٍ وعمرانٍ ورحمة، نستحضر ما تعلّمناه معًا في فنار: أن النصر الحقيقي لا ينتهي بسقوط الطغيان، بل يبدأ حين تتحوّل الفرحة إلى وعيٍ، والأملُ إلى مشروعٍ، وحين تنهض الأمة بشبابها وعقولها لتحفظ هذا النصر وتستثمره ليكون خطوةً نحو الأحسن فالأحسن.
+
+أدام الله على الشام وأهلها الأمنَ والسكينة والرشاد، وجعلنا وإياكم مفاتيحَ للخير وبناءً للأمة على بصيرة. 🌿`;
+
+const SHIFTS_DATA = [
+  { icon: '🔓', title: '1. سقوط جدار اليأس', text: 'لأول مرة منذ عقودٍ طويلة، تكسّر الوهم القائل إن الطغيان قدرٌ أبدي لا يزول؛ فأعاد التحريرُ للأمةِ روحَ الأمل وفتحَ في وجدان شبابها نافذةً رحبةً للثقة بالمستقبل.' },
+  { icon: '🌟', title: '2. استعادة الثقة بسنن الله والأسباب', text: 'رأى المسلمون بأعينهم كيف تتضافر الأسبابُ بقدرة الله عزّ وجلّ حين يثبت أصحاب الحق ويحسنون التوكّل، فتتحول لحظةُ الانسداد التام إلى لحظةِ فتحٍ وفرجٍ مبين.' },
+  { icon: '🕊️', title: '3. الشام فسحةُ أملٍ للشعوب', text: 'لم تكن الفرحةُ سوريّةً فحسب، بل امتدّت إلى طرابلسَ الشام وكلّ بيتٍ عربيٍّ ومسلمٍ يتوق إلى الحرية والكرامة، لتكون الشامُ منارةَ أملٍ ومقدمةً لاسترداد عافية الأمة.' },
+  { icon: '🏗️', title: '4. من نشوة النصر إلى مسؤولية البناء', text: 'النصرُ الفكري الحقيقي هو الانتقال من فرحة السقوط إلى همّ العمران: بناء الإنسان، وترسيخ العدل، وإصلاح المؤسسات بعقلٍ هادئٍ ووعيٍ راشد.' }
+];
+
+const SPEAKERS_DATA = [
+  {
+    name: 'الدكتور عبد الله عتر',
+    tag: 'الحرية الفكرية والاجتماعية',
+    question: '«بعد عامين من التخلص من الاستبداد السياسي، إلى أي مدى تحررنا من ثقافة الاستبداد الفكري والاجتماعي؟ وكيف ننتقل من ثقافة الاستبداد إلى فضاءات الحرية الحقيقية؟»',
+    keys: [
+      'التمييز بين إسقاط النظام السياسي وبين تفكيك رواسب الاستبداد الكامنة في الأسرة والمؤسسة والخطاب اليومي.',
+      'الحرية الحقيقية ليست فوضى، بل منظومةٌ تحمي حقَّ النقد البنّاء، وتستبدل التخوينَ بالحوار المنضبط.',
+      'بناء ثقافة الحرية يبدأ من التربية والتعليم والمنابر الفكرية الحرة التي تُشجّع على المساءلة والإنصاف.'
+    ]
+  },
+  {
+    name: 'الدكتور ياسر القادري',
+    tag: 'السلطة والمجتمع الأهلي',
+    question: '«على من تقع مسؤولية بناء سوريا الجديدة، السلطة أم المجتمع؟ وكيف تتوزع المسؤوليات بينهما؟ وإلى أي مدى نجحنا في بناء مجتمع أهلي يمتلك القدرة على المبادرة والتأثير؟»',
+    keys: [
+      'الدولةُ توفّر الأمن والقانون والبنية التحتية، بينما يصنع المجتمعُ الأهلي المبادرةَ والحيويةَ والرقابةَ المجتمعية.',
+      'تضخّم دور السلطة وحدها يُعيد إنتاج التسلّط، وغياب المجتمع الأهلي يُضعف استدامة المشاريع التنموية.',
+      'نجاح المرحلة يُقاس بقدرة المؤسسات الأهلية والمبادرات الشبابية على العمل المستقل والمنظّم.'
+    ]
+  },
+  {
+    name: 'الدكتورة كندة حواصلي',
+    tag: 'العدالة والسلم الأهلي',
+    question: '«كيف نجمع بين العدالة والمصالحة والسلم الأهلي؟ وما دور المجتمع الأهلي في تحقيق ذلك؟ وأي طريق يقود إلى الاستقرار: طيّ صفحة الماضي أم فتحها على مصراعيها؟»',
+    keys: [
+      'طيّ الصفحة دون إنصافٍ يُبقي الجراح مفتوحة، وفتحها بروح الانتقام يُهدّد السلم الأهلي؛ والحلّ هو «العدالة الانتقالية».',
+      'المصالحة الحقيقية تقوم على جبر ضرر الضحايا، ومحاسبة المسؤولين عن الجرائم، وتوثيق الذاكرة بإنصاف.',
+      'للمجتمع الأهلي والعلماء والوجهاء دورٌ محوري في رأب الصدع وترسيخ ثقافة العفو المنضبط بالعدل.'
+    ]
+  },
+  {
+    name: 'الأستاذ الدكتور عماد الدين الرشيد',
+    tag: 'التعدد الهوياتي والهوية الجامعة',
+    question: '«بعد عامين من التحرير، كيف أثّر تعدد الانتماءات الدينية والثقافية والاجتماعية في هوية المجتمع السوري؟ وكيف نستطيع، في ظل هذا التعدد الهوياتي، بناء هوية جامعة لوطن واحد يتسع لجميع السوريين؟»',
+    keys: [
+      'التنوّع التاريخي في الشام واقعٌ أصيل، يتحوّل من مصدر توتّر إلى مصدر ثراء حين يُدار بعقد اجتماعي عادل.',
+      'الهوية الجامعة لا تُلغي الخصوصيات، بل تجمع الجميع تحت مظلّة المواطنة المتساوية والعدل وصيانة الحقوق.',
+      'تفعيل المشاريع التنموية والثقافية المشتركة يُذيب الاستقطاب ويُرسّخ الانتماء للوطن الواحد.'
+    ]
+  }
+];
+
+const PATHS_DATA = [
+  {
+    short: 'المسار الأول: الإسقاط الكامل',
+    title: 'المسار الأول: إسقاط جميع المؤسسات وإعادة بنائها من الصفر',
+    pros: 'التخلص الجذري والسريع من بؤر الفساد والبيروقراطية القديمة، والبدء بهيكلة نظيفة تمامًا.',
+    risks: 'فراغ إداري وخدمي وأمني حاد، وضياع الخبرات الفنية التراكمية، وكلفة زمنية ومادية باهظة تضرّ بحياة الناس اليومية.'
+  },
+  {
+    short: 'المسار الثاني: الإبقاء والإصلاح التدريجي',
+    title: 'المسار الثاني: إبقاء المؤسسات كما هي ومحاولة الإصلاح التدريجي',
+    pros: 'استمرار الخدمات الأساسية دون انقطاع وتجنّب الصدمة الإدارية الفورية.',
+    risks: 'مقاومة شديدة للتغيير من داخل الشبكات القديمة، مما قد يُفرغ الإصلاح من مضمونه ويُبقي أعطاب الماضي قائمة.'
+  },
+  {
+    short: 'المسار الثالث: الانتقاء والتأهيل (المختار واقعيًّا)',
+    title: 'المسار الثالث (المختار واقعيًّا): إنهاء ما لا بدّ منه وإصلاح ما ينفع بقاؤه',
+    pros: 'موازنة عملية تحفظ استمرارية الدولة وتُزيل المؤسسات القمعية غير القابلة للإصلاح.',
+    risks: 'التحدّي الحقيقي: حاجته الماسّة إلى بوصلة معرفية واضحة وتأصيل علمي معمّق، وإلّا انزلق إلى حالة هجينة مشوّهة لا هي دولة حديثة ناضجة ولا نظام إسلامي مؤصّل.'
+  }
+];
+
+const QUIZ_DATA = [
+  { q: 'ما الحديث الصحيح الوارد في صحيح البخاري في الدعاء لبلاد الشام؟', opts: ['«اللهم بارك لنا في شامنا، اللهم بارك لنا في يمننا»', '«الشام أرض التجارة وحدها»', '«لا علم إلا في الشام»'], ans: 0, exp: 'رواه البخاري (ح 1037) عن ابن عمر رضي الله عنهما، وهو أصلٌ في بركة الشام وأهلها.' },
+  { q: 'ما المعنى الذي يجمع طرابلسَ الشام ودمشقَ الأبيّة في هذه الذكرى؟', opts: ['جوار جغرافي عابر فقط', 'جرحٌ واحدٌ في سنوات المحنة والاعتقال، وفرحةٌ واحدةٌ وأملٌ مشتركٌ في النهضة', 'منافسة اقتصادية محلية'], ans: 1, exp: 'تقاسمت المدينتان وجع المعتقلين السوريين واللبنانيين، ثم تقاسمتا فرحة الفرج.' },
+  { q: 'ما الفرق الجوهري الذي يطرحه د. عبد الله عتر حول التحرر بعد عامين؟', opts: ['الفرق بين سقوط الاستبداد السياسي وبين التحرر من ثقافة الاستبداد الفكري والاجتماعي', 'الفرق بين الشعر والنثر', 'الفرق بين المدن والقرى'], ans: 0, exp: 'إسقاط النظام السياسي خطوةٌ أولى، يليها جهدٌ تربويٌّ وثقافيٌّ لتفكيك رواسب الاستبداد الفكري.' },
+  { q: 'ما دور المجتمع الأهلي في بناء سوريا الجديدة وفق محور د. ياسر القادري؟', opts: ['الانتظار السلبي لما تفعله السلطة فقط', 'المبادرة والتأثير والرقابة المجتمعية بتكامل متوازن مع مؤسسات الدولة', 'إلغاء دور القانون والمؤسسات'], ans: 1, exp: 'النهضة المستدامة تقوم على شراكة متوازنة بين دولة عادلة ومجتمع أهلي حيّ ومبادر.' },
+  { q: 'وفق معادلة الفاروقي، ما شرط النهضة المؤسسية الراشدة بعد التحرير؟', opts: ['استيراد القوالب الغربية بلا نقد', 'الاكتفاء بالشعارات النظرية دون فقه الواقع', 'الجمع بين التأصيل الشرعي المقاصدي وفهم الدولة الحديثة ونقدها مع فقه الواقع'], ans: 2, exp: 'غياب أيٍّ من الركيزتين يُنتج إما تغريبًا فاقدًا للهوية أو شعارات عاجزة عن التنزيل.' },
+  { q: 'ما الغاية العليا من استثمار نصر التحرير في رؤية مؤسسة فنار؟', opts: ['الاكتفاء بالاحتفال العاطفي العابر', 'تحويل الفرحة إلى وعيٍ ومشروعِ بناءٍ وعمرانٍ يمهّد لنهضة الأمة', 'الانكفاء عن الشأن العام'], ans: 1, exp: 'النصر الحقيقي يُحفظ بالوعي والعلم والعمل المؤسسي المستمر.' }
+];
+
+const MOTTOS = [
+  'حين أُغلقت الأسبابُ فتحَ اللهُ فجرَ الشام؛ ليكون نصرُنا وعيًا وبناءً وعمرانًا.',
+  'سقط جدارُ اليأس في نفوسنا، وعاد اليقينُ بأن فجرَ الأمة أقربُ مما نظنّ.',
+  'من طرابلسَ الشام إلى دمشقَ الأبيّة: جرحٌ واحدٌ في المحنة، وأملٌ واحدٌ في النهضة.',
+  'النصرُ الحقيقي يبدأ حين نُحوّل فرحةَ التحرير إلى مشروعِ علمٍ وعملٍ وإتقان.'
+];
+
+/* ================= STATE ================= */
+const STORE_KEY = 'fanar_tahrir_clean_v2';
+let state = {
+  theme: 'light',
+  activeTab: 'tab-1',
+  activePath: 2,
+  faruqi: { modern: true, sharia: true },
+  draft: { p1: '', p2: '', p3: '', p4: '' },
+  quiz: {},
+  cardTheme: 'emerald'
+};
+
+function loadState() {
+  try {
+    const raw = localStorage.getItem(STORE_KEY);
+    if (raw) state = Object.assign(state, JSON.parse(raw));
+  } catch (e) {}
+}
+function saveState() {
+  try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {}
+}
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg; t.classList.add('show');
+  clearTimeout(window._tt); window._tt = setTimeout(() => t.classList.remove('show'), 2800);
+}
+function copyText(txt, msg) {
+  const ta = document.createElement('textarea');
+  ta.value = txt; document.body.appendChild(ta); ta.select();
+  try { document.execCommand('copy'); showToast(msg || 'تم النسخ بنجاح'); } catch (e) { showToast('تعذّر النسخ التلقائي'); }
+  document.body.removeChild(ta);
+}
+function copyGreeting() { copyText(GREETING_TEXT, 'تم نسخ رسالة التهنئة من طرابلسَ الشام إلى دمشقَ الأبيّة ✨'); }
+
+/* ================= THEME & TABS ================= */
+function applyTheme() {
+  document.documentElement.setAttribute('data-theme', state.theme);
+  document.getElementById('theme-btn').textContent = state.theme === 'dark' ? '☀️ نهاري' : '🌙 ليلي';
+}
+function toggleTheme() { state.theme = state.theme === 'dark' ? 'light' : 'dark'; applyTheme(); saveState(); }
+function switchTab(id) {
+  state.activeTab = id;
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('tbtn-' + id.split('-')[1]).classList.add('active');
+  saveState(); window.scrollTo({ top: 0, behavior: 'smooth' });
+  if (id === 'tab-5') drawPrideCard();
+}
+
+/* ================= TAB 1 & 2 ================= */
+function renderTab1() {
+  document.getElementById('shifts-container').innerHTML = SHIFTS_DATA.map((s, i) => `
+    <div class="exp-card ${i === 0 ? 'open' : ''}">
+      <div class="exp-head" onclick="this.parentElement.classList.toggle('open')">
+        <strong style="color:var(--emerald);font-size:.95rem;">${s.icon} ${s.title}</strong>
+        <span class="exp-arrow">▼</span>
+      </div>
+      <div class="exp-body">${s.text}</div>
+    </div>
+  `).join('');
+}
+
+function renderTab2() {
+  document.getElementById('speakers-grid').innerHTML = SPEAKERS_DATA.map(s => `
+    <div class="card" style="margin-bottom:0;display:flex;flex-direction:column;gap:12px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+        <strong style="font-size:1.06rem;color:var(--emerald);">${s.name}</strong>
+        <span class="badge badge-gold">${s.tag}</span>
+      </div>
+      <div class="box-gold" style="font-size:.9rem;font-weight:700;line-height:1.8;">${s.question}</div>
+      <div class="exp-card">
+        <div class="exp-head" onclick="this.parentElement.classList.toggle('open')" style="padding:11px 14px;">
+          <strong style="font-size:.84rem;color:var(--emerald);">🔍 أبعاد السؤال ومفاتيح القراءة العميقة</strong>
+          <span class="exp-arrow">▼</span>
+        </div>
+        <div class="exp-body">
+          <ul style="padding-right:18px;display:flex;flex-direction:column;gap:7px;">
+            ${s.keys.map(k => `<li>${k}</li>`).join('')}
+          </ul>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+/* ================= TAB 3: PATHS & FARUQI ================= */
+function selectPath(idx) { state.activePath = idx; saveState(); renderPaths(); }
+function renderPaths() {
+  document.getElementById('paths-tabs').innerHTML = PATHS_DATA.map((p, i) => `
+    <button class="btn ${state.activePath === i ? 'btn-primary' : ''}" onclick="selectPath(${i})">${p.short}</button>
+  `).join('');
+  const p = PATHS_DATA[state.activePath];
+  document.getElementById('path-detail-box').innerHTML = `
+    <h3 style="color:var(--emerald);font-size:1.02rem;margin-bottom:8px;">${p.title}</h3>
+    <p style="font-size:.88rem;margin-bottom:8px;"><strong style="color:var(--success);">✅ المزايا:</strong> ${p.pros}</p>
+    <p style="font-size:.88rem;"><strong style="color:var(--danger);">⚠️ المخاطر والتحديات:</strong> ${p.risks}</p>
+  `;
+}
+
+function toggleFaruqi(key) {
+  state.faruqi[key] = !state.faruqi[key];
+  saveState(); renderFaruqi();
+}
+function renderFaruqi() {
+  const m = state.faruqi.modern, s = state.faruqi.sharia;
+  const swM = document.getElementById('sw-modern'), swS = document.getElementById('sw-sharia');
+  swM.classList.toggle('on', m); swM.setAttribute('aria-checked', String(m));
+  swS.classList.toggle('on', s); swS.setAttribute('aria-checked', String(s));
+
+  const res = document.getElementById('faruqi-result');
+  if (m && s) {
+    res.className = 'box-success';
+    res.innerHTML = `<strong style="display:block;font-size:1rem;margin-bottom:5px;">🌟 اجتماع الركيزتين مع فقه الواقع = نهضةٌ راشدة</strong>
+      <p style="font-size:.88rem;">نموذج حضاري ناضج يجمع النافع من أدوات الدولة الحديثة وينبذ الفاسد منها، ويُنزّل أصول النظام الإسلامي ومقاصده على الواقع بتدرجٍ وحكمة.</p>`;
+  } else if (m && !s) {
+    res.className = 'box-danger';
+    res.innerHTML = `<strong style="display:block;font-size:1rem;margin-bottom:5px;">🧭 الدولة الحديثة وحدها = تغريبٌ وفقدانُ هوية</strong>
+      <p style="font-size:.88rem;">استنساخ قوالب إدارية وقانونية جاهزة دون تصفية شرعية ومقاصدية، مما يولّد فجوةً عميقة بين المؤسسات وقيم المجتمع وهويته.</p>`;
+  } else if (!m && s) {
+    res.className = 'box-gold';
+    res.innerHTML = `<strong style="display:block;font-size:1rem;margin-bottom:5px;">☁️ التأصيل النظري وحده = شعاراتٌ غير قابلة للتنزيل</strong>
+      <p style="font-size:.88rem;">حماسٌ صادق للمبادئ لكنه يفتقر لمعرفة آليات الدولة الحديثة وإدارة المؤسسات، فيتعثر عند معالجة تعقيدات الواقع.</p>`;
+  } else {
+    res.className = 'box-danger';
+    res.innerHTML = `<strong style="display:block;font-size:1rem;margin-bottom:5px;">⚠️ غياب الركيزتين معًا = فوضى وارتجالٌ مشوّه</strong>
+      <p style="font-size:.88rem;">لا تأصيلَ علميًّا للنظام الإسلامي ولا فهمَ حقيقيًّا للدولة الحديثة؛ فتنشأ حالةٌ هجينةٌ مشوّهة تستهلك الجهد والوقت دون أثرٍ راسخ.</p>`;
+  }
+}
+
+/* ================= TAB 4: DRAFT & 5:00 TIMER ================= */
+function updateDraft() {
+  state.draft = {
+    p1: document.getElementById('sp-1').value,
+    p2: document.getElementById('sp-2').value,
+    p3: document.getElementById('sp-3').value,
+    p4: document.getElementById('sp-4').value
+  };
+  saveState();
+  const full = [state.draft.p1, state.draft.p2, state.draft.p3, state.draft.p4].map(x => x.trim()).filter(Boolean).join('\n\n');
+  const words = full ? full.split(/\s+/).filter(Boolean).length : 0;
+  const secs = Math.round((words / 130) * 60);
+  const mm = Math.floor(secs / 60), ss = String(secs % 60).padStart(2, '0');
+
+  document.getElementById('sp-words').textContent = words;
+  document.getElementById('sp-time').textContent = `${mm}:${ss}`;
+  const b = document.getElementById('sp-badge');
+  if (secs > 300) {
+    b.textContent = '⚠️ تجاوزت 5 دقائق — اختصر قليلًا!';
+    b.style.background = 'var(--danger-soft)'; b.style.color = 'var(--danger)';
+  } else if (words >= 550 && words <= 650) {
+    b.textContent = '🌟 طول مثالي لخمس دقائق (550–650 كلمة)';
+    b.style.background = 'var(--success-soft)'; b.style.color = 'var(--emerald)';
+  } else {
+    b.textContent = 'المستهدف: 550–650 كلمة (≤ 5:00)';
+    b.style.background = 'var(--success-soft)'; b.style.color = 'var(--emerald)';
+  }
+  const prev = document.getElementById('sp-preview');
+  prev.textContent = full || 'ستتجمع مسودة كلمتك هنا تلقائيًّا فور الكتابة...';
+  prev.style.color = full ? 'var(--text)' : 'var(--text-muted)';
+}
+function copyDraft() {
+  const full = [state.draft.p1, state.draft.p2, state.draft.p3, state.draft.p4].map(x => x.trim()).filter(Boolean).join('\n\n');
+  if (!full) { showToast('اكتب مسودتك أولًا قبل النسخ.'); return; }
+  copyText(full, 'تم نسخ مسودة كلمتك بنجاح 📋');
+}
+function clearDraft() {
+  ['sp-1','sp-2','sp-3','sp-4'].forEach(id => document.getElementById(id).value = '');
+  updateDraft(); showToast('تم مسح المسودة');
+}
+
+// 5:00 Countdown Timer
+let remSec = 300, tInt = null, tRun = false;
+function updateTimerUI() {
+  const m = String(Math.floor(remSec / 60)).padStart(2, '0');
+  const s = String(remSec % 60).padStart(2, '0');
+  document.getElementById('reh-clock').textContent = `${m}:${s}`;
+  document.getElementById('reh-btn').textContent = tRun ? '⏸ إيقاف مؤقت' : '▶ ابدأ البروفة';
+
+  const elapsed = 300 - remSec;
+  const pct = (elapsed / 300) * 100;
+  const bar = document.getElementById('reh-bar');
+  const cue = document.getElementById('reh-cue');
+  bar.style.width = pct + '%';
+
+  if (remSec === 0) {
+    bar.style.backgroundColor = '#B91C1C';
+    cue.textContent = '⏰ انتهت الدقائق الخمس (5:00) — أحسنتَ التدريب!';
+  } else if (elapsed < 210) {
+    bar.style.backgroundColor = '#0B4F4A';
+    cue.textContent = '🟢 إيقاع ممتاز (0:00 – 3:30): اعرض الافتتاح والجوهر الفكري بهدوء.';
+  } else if (elapsed < 270) {
+    bar.style.backgroundColor = '#C9963B';
+    cue.textContent = '🟡 تنبيه الإيقاع (3:30 – 4:30): انتقل إلى المسؤولية والمشروع وتهيّأ للختام.';
+  } else {
+    bar.style.backgroundColor = '#B91C1C';
+    cue.textContent = '🔴 آخر 30 ثانية (4:30 – 5:00): قدّم رسالتك الختامية المركّزة.';
+  }
+}
+function toggleTimer() {
+  if (tRun) { clearInterval(tInt); tRun = false; updateTimerUI(); return; }
+  if (remSec <= 0) remSec = 300;
+  tRun = true; updateTimerUI();
+  tInt = setInterval(() => {
+    remSec--; updateTimerUI();
+    if (remSec <= 0) { clearInterval(tInt); tRun = false; updateTimerUI(); showToast('انتهى وقت البروفة (5:00 دقائق)!'); }
+  }, 1000);
+}
+function resetTimer() { clearInterval(tInt); tRun = false; remSec = 300; updateTimerUI(); }
+
+/* ================= TAB 5: QUIZ & CANVAS CARD ================= */
+function pickQuiz(qi, oi) { state.quiz[qi] = oi; saveState(); renderQuiz(); }
+function resetQuiz() { state.quiz = {}; saveState(); renderQuiz(); showToast('تمت إعادة الاختبار'); }
+function renderQuiz() {
+  let score = 0;
+  document.getElementById('quiz-container').innerHTML = QUIZ_DATA.map((item, qi) => {
+    const ch = state.quiz[qi];
+    if (ch === item.ans) score++;
+    return `
+      <div class="box-soft" style="margin-bottom:12px;">
+        <strong style="display:block;font-size:.92rem;margin-bottom:8px;">${qi + 1}. ${item.q}</strong>
+        ${item.opts.map((o, oi) => {
+          let cls = 'opt-btn';
+          if (ch !== undefined) {
+            if (oi === item.ans) cls += ' correct';
+            else if (ch === oi) cls += ' wrong';
+          }
+          return `<button class="${cls}" onclick="pickQuiz(${qi}, ${oi})">${o}</button>`;
+        }).join('')}
+        ${ch !== undefined ? `<div style="font-size:.82rem;color:var(--emerald);font-weight:700;margin-top:4px;">💡 ${item.exp}</div>` : ''}
+      </div>
+    `;
+  }).join('');
+  document.getElementById('quiz-score').textContent = `النتيجة: ${score} / ${QUIZ_DATA.length}`;
+}
+
+/* HTML5 Canvas Pride Card (1080x1080) */
+function onMottoSelect() {
+  const v = document.getElementById('c-motto-sel').value;
+  document.getElementById('c-custom-wrap').style.display = v === 'custom' ? 'block' : 'none';
+  drawPrideCard();
+}
+function setCardTheme(th) {
+  state.cardTheme = th; saveState();
+  ['emerald','gold','night'].forEach(k => document.getElementById('sw-th-' + k).classList.toggle('active', k === th));
+  drawPrideCard();
+}
+function wrapCanvasText(ctx, text, x, y, maxW, lineH) {
+  const words = text.split(/\s+/);
+  let line = '', lines = [];
+  for (let i = 0; i < words.length; i++) {
+    const test = line ? line + ' ' + words[i] : words[i];
+    if (ctx.measureText(test).width > maxW && line) { lines.push(line); line = words[i]; }
+    else line = test;
+  }
+  if (line) lines.push(line);
+  const startY = y - ((lines.length - 1) * lineH) / 2;
+  lines.forEach((l, idx) => ctx.fillText(l, x, startY + idx * lineH));
+}
+function drawPrideCard() {
+  const canvas = document.getElementById('pride-canvas');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  const W = 1080, H = 1080;
+
+  const palettes = {
+    emerald: { bg1: '#073632', bg2: '#0B4F4A', accent: '#E8C276', text: '#FFF9EB', sub: '#D2EBE7', pat: 'rgba(232,194,118,0.08)' },
+    gold:    { bg1: '#FBF4E4', bg2: '#F0DEC0', accent: '#9A6B1E', text: '#1A2D2B', sub: '#5A4620', pat: 'rgba(154,107,30,0.08)' },
+    night:   { bg1: '#0A131A', bg2: '#132634', accent: '#E8C276', text: '#F4F7F9', sub: '#AFC4D4', pat: 'rgba(232,194,118,0.07)' }
+  };
+  const p = palettes[state.cardTheme] || palettes.emerald;
+
+  // Background gradient
+  const grad = ctx.createLinearGradient(0, 0, W, H);
+  grad.addColorStop(0, p.bg1); grad.addColorStop(1, p.bg2);
+  ctx.fillStyle = grad; ctx.fillRect(0, 0, W, H);
+
+  // Subtle geometric lattice
+  ctx.strokeStyle = p.pat; ctx.lineWidth = 2;
+  for (let x = 0; x < W; x += 90) {
+    for (let y = 0; y < H; y += 90) {
+      ctx.beginPath();
+      ctx.moveTo(x + 45, y); ctx.lineTo(x + 90, y + 45);
+      ctx.lineTo(x + 45, y + 90); ctx.lineTo(x, y + 45);
+      ctx.closePath(); ctx.stroke();
+    }
+  }
+
+  // Ornate Double Frame
+  ctx.strokeStyle = p.accent; ctx.lineWidth = 6;
+  ctx.strokeRect(46, 46, W - 92, H - 92);
+  ctx.lineWidth = 2;
+  ctx.strokeRect(64, 64, W - 128, H - 128);
+
+  // Top Emblem Circle
+  ctx.beginPath(); ctx.arc(W / 2, 165, 56, 0, Math.PI * 2);
+  ctx.fillStyle = 'rgba(201,150,59,0.18)'; ctx.fill();
+  ctx.lineWidth = 4; ctx.strokeStyle = p.accent; ctx.stroke();
+
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.direction = 'rtl';
+  ctx.fillStyle = p.accent;
+  ctx.font = '900 58px Cairo, sans-serif';
+  ctx.fillText('ف', W / 2, 168);
+
+  // Header Subtitle
+  ctx.font = '800 32px Cairo, sans-serif';
+  ctx.fillStyle = p.accent;
+  ctx.fillText('✦ عامان على التحرير | مؤسسة فنار الفكرية ✦', W / 2, 275);
+
+  // Divider
+  ctx.beginPath(); ctx.moveTo(W/2 - 180, 325); ctx.lineTo(W/2 + 180, 325);
+  ctx.strokeStyle = p.accent; ctx.lineWidth = 2.5; ctx.stroke();
+
+  // Main Quote
+  const sel = document.getElementById('c-motto-sel').value;
+  const quoteRaw = sel === 'custom'
+    ? (document.getElementById('c-custom-text').value.trim() || MOTTOS[0])
+    : MOTTOS[Number(sel)];
+  ctx.fillStyle = p.text;
+  ctx.font = '700 54px Amiri, Cairo, serif';
+  wrapCanvasText(ctx, `«${quoteRaw}»`, W / 2, 540, 820, 86);
+
+  // Divider Bottom
+  ctx.beginPath(); ctx.moveTo(W/2 - 140, 760); ctx.lineTo(W/2 + 140, 760);
+  ctx.strokeStyle = p.accent; ctx.lineWidth = 2; ctx.stroke();
+
+  // Name & City
+  const name = document.getElementById('c-name').value.trim() || 'أحد أبناء فنار';
+  const city = document.getElementById('c-city').value.trim() || 'طرابلسَ الشام — دمشقَ الأبيّة';
+  ctx.fillStyle = p.accent;
+  ctx.font = '800 40px Cairo, sans-serif';
+  ctx.fillText(name, W / 2, 830);
+
+  ctx.fillStyle = p.sub;
+  ctx.font = '700 30px Cairo, sans-serif';
+  ctx.fillText(city, W / 2, 888);
+
+  // Footer Signature
+  ctx.fillStyle = p.sub;
+  ctx.font = '600 24px Cairo, sans-serif';
+  ctx.fillText('فجر الشام وأسئلة النهضة • 2026', W / 2, 972);
+}
+
+function downloadCardPNG() {
+  drawPrideCard();
+  const canvas = document.getElementById('pride-canvas');
+  const link = document.createElement('a');
+  link.download = 'fanar-two-years-liberation.png';
+  link.href = canvas.toDataURL('image/png');
+  link.click();
+  showToast('تم تحميل بطاقة الفخر كصورة PNG بنجاح 🎉');
+}
+
+/* ================= INIT ================= */
+function initApp() {
+  loadState();
+  applyTheme();
+  renderTab1();
+  renderTab2();
+  renderPaths();
+  renderFaruqi();
+  document.getElementById('sp-1').value = state.draft.p1 || '';
+  document.getElementById('sp-2').value = state.draft.p2 || '';
+  document.getElementById('sp-3').value = state.draft.p3 || '';
+  document.getElementById('sp-4').value = state.draft.p4 || '';
+  updateDraft();
+  updateTimerUI();
+  renderQuiz();
+  setCardTheme(state.cardTheme || 'emerald');
+  switchTab(state.activeTab || 'tab-1');
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(drawPrideCard);
+}
+window.addEventListener('DOMContentLoaded', initApp);
+</script>
+</body>
+</html>
